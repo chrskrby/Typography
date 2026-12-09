@@ -1,6 +1,6 @@
 # Reductive Structural Typography — Rules
 
-The spec: how the tool behaves, and why. By Chris Kirby, first made 21 November 2026. Describes v33. What changed in each version, and when, is in CHANGELOG.md.
+The spec: how the tool behaves, and why. By Chris Kirby, first made 21 November 2026. Describes v34. What changed in each version, and when, is in CHANGELOG.md.
 
 ## Terms
 
@@ -264,7 +264,7 @@ Why the motion row sits above the text, not by the actions: it chooses which key
   - `Author` (tEXt): Chris Kirby.
   - `Software` (tEXt): reductive structural typography and the version.
   - `Creation Time` (tEXt): when it was saved, in the PNG convention (RFC 1123).
-  - `Source` (tEXt): the site's URL, https://chrskrby.com/typography/.
+  - `Source` (tEXt): the site's URL, https://typography.chrskrby.com/.
   - `rst-recipe` (iTXt, UTF-8, uncompressed): the recipe.
 - **video:** a 1080 × 1080 square at 60 fps, each frame framed like the png card (the letters' longer side at 80%).
   - With loop on, exactly one loop, ending one frame before it starts again, so it repeats cleanly. With loop off, the whole length plus the final frame.
@@ -298,14 +298,15 @@ Why the motion row sits above the text, not by the actions: it chooses which key
   - Files from older versions reopen with the settings they were saved with, but can lay out a little differently where the layout has changed since.
 - **Opening:** the **open** button (a file picker, which also works on phones) or dropping a file anywhere. While a file is dragged over the page, the whole page shows "drop to open" in the two colours. Opening closes the about page if it's open.
 - **Link:** a recipe in the URL as `#r=` followed by the recipe JSON, base64url-encoded, is applied on load. The **link** button builds one for what's on screen, motion included, and copies it.
-  - It always points at the site, https://chrskrby.com/typography/, whichever copy of the tool made it, so links open there.
+  - It always points at the site, https://typography.chrskrby.com/, whichever copy of the tool made it, so links open there.
   - If copying is refused, on the site the link goes into the address bar to copy from there; anywhere else the button says it couldn't copy.
   - A still's link is about 500 characters; a two-keyframe animation about 1,500. Tested: a still and a two-keyframe animation reopen from their links exactly (every letter's path identical; keyframes, texts and settings restored).
 - **Where metadata survives:** sending the file directly (AirDrop, email, Dropbox) keeps it. Most social platforms and messaging apps strip PNG metadata, and Figma and SVG optimisers strip SVG metadata. The link is the form that always survives.
 
 ## Hosting
 
-- Live at https://chrskrby.com/typography/, served from the `typography/` folder of the `chrskrby/chrskrby.github.io` repository.
+- Live at https://typography.chrskrby.com/, served by Cloudflare Pages from the `chrskrby/typography` repository.
+- The old address, https://chrskrby.com/typography/, redirects there with the `#r=…` part intact, so links made before v34 still open.
 - The page's title carries no version, so a tab or bookmark reads the same whatever version is live. The about page and exported files carry the version.
 
 ## About page

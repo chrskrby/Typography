@@ -2,6 +2,10 @@
 
 Reductive structural typography, by Chris Kirby. Every version was saved as it was made; dates are Melbourne time. How the current version behaves is in RULES.md, which uses the same rule numbers referred to here.
 
+## v34 · 10 Dec 2026
+
+- Moved to its own address, https://typography.chrskrby.com/, with its own repository. Links and exported files now point there. The old address, chrskrby.com/typography/, redirects, so links made by v33 still open.
+
 ## v33 · 29 Nov 2026
 
 - **link** button: copies a link that opens the composition exactly as it is, motion included. Links always point at https://chrskrby.com/typography/, whichever copy of the tool made them.

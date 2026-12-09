@@ -4,7 +4,7 @@ What is the least we need to define about a letter for it to remain that letter?
 
 A parametric typeface and composition tool. Each character is reduced to a map of its essential strokes and how they join. Lengths, proportions, weights and corners are free to vary within that structure, and letters nest and interleave to fill a composition.
 
-**Live:** https://chrskrby.com/typography/
+**Live:** https://typography.chrskrby.com/
 By Chris Kirby, first made 21 November 2026.
 
 ## Files
