@@ -2,6 +2,10 @@
 
 Reductive structural typography, by Chris Kirby. Every version was saved as it was made; dates are Melbourne time. How the current version behaves is in RULES.md, which uses the same rule numbers referred to here.
 
+## v35 · 19 Dec 2026
+
+- Home-screen icon: added to a phone's home screen, the tool now shows the same "a" icon as the home page, is called Typography, and opens as its own app. The icon also shows in the browser tab. The icons are square with the cream ground filled to the corners, since phones round icons themselves.
+
 ## v34 · 10 Dec 2026
 
 - Moved to its own address, https://typography.chrskrby.com/, with its own repository. Links and exported files now point there. The old address, chrskrby.com/typography/, redirects, so links made by v33 still open.

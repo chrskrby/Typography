@@ -10,6 +10,7 @@ By Chris Kirby, first made 21 November 2026.
 ## Files
 
 - `index.html`: the whole tool. No build step and no dependencies: open it in a browser and it runs.
+- `manifest.json` and `icon-*.png`: the home-screen name and icon.
 - `RULES.md`: the spec. How it behaves, and why.
 - `CHANGELOG.md`: what changed in each version, with dates.
 
@@ -23,5 +24,6 @@ By Chris Kirby, first made 21 November 2026.
 
 - **Code:** MIT (see `LICENSE`). Use it, change it, share it; keep the copyright notice.
 - **Writing** (this readme, `RULES.md` and `CHANGELOG.md`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reuse it with credit to Chris Kirby.
+- **Icons** (`icon-*.png`): © Chris Kirby, all rights reserved.
 
 Fork it and play. To suggest a change back, open a pull request.
