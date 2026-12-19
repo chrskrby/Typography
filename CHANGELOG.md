@@ -2,6 +2,10 @@
 
 Reductive structural typography, by Chris Kirby. Every version was saved as it was made; dates are Melbourne time. How the current version behaves is in RULES.md, which uses the same rule numbers referred to here.
 
+## v36 · 19 Dec 2026
+
+- Tab icon: rounded corners, like the home page's tile. v35 used the square home-screen icon in the tab too, which looked jarring. The home-screen icon stays square, since phones round it.
+
 ## v35 · 19 Dec 2026
 
 - Home-screen icon: added to a phone's home screen, the tool now shows the same "a" icon as the home page, is called Typography, and opens as its own app. The icon also shows in the browser tab. The icons are square with the cream ground filled to the corners, since phones round icons themselves.

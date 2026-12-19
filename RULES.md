@@ -1,6 +1,6 @@
 # Reductive Structural Typography — Rules
 
-The spec: how the tool behaves, and why. By Chris Kirby, first made 21 November 2026. Describes v35. What changed in each version, and when, is in CHANGELOG.md.
+The spec: how the tool behaves, and why. By Chris Kirby, first made 21 November 2026. Describes v36. What changed in each version, and when, is in CHANGELOG.md.
 
 ## Terms
 
@@ -308,7 +308,8 @@ Why the motion row sits above the text, not by the actions: it chooses which key
 - Live at https://typography.chrskrby.com/, served by Cloudflare Pages from the `chrskrby/typography` repository.
 - The old address, https://chrskrby.com/typography/, redirects there with the `#r=…` part intact, so links made before v34 still open.
 - The page's title carries no version, so a tab or bookmark reads the same whatever version is live. The about page and exported files carry the version.
-- **Home screen:** added to a phone's home screen, it's called Typography, shows the home page's "a" icon and opens as its own app, without the browser's bars. The icons are square, with the cream ground filled to the corners, because phones round icons themselves (iOS fills transparent corners with black). A smaller-art copy (`icon-maskable-512.png`) keeps the letter inside the circle Android crops to. The same icon shows in the browser tab.
+- **Home screen:** added to a phone's home screen, it's called Typography, shows the home page's "a" icon and opens as its own app, without the browser's bars. The icons are square, with the cream ground filled to the corners, because phones round icons themselves (iOS fills transparent corners with black). A smaller-art copy (`icon-maskable-512.png`) keeps the letter inside the circle Android crops to.
+- **Browser tab:** `favicon.png`, the home page's icon as it is, with its own rounded corners. A square tab icon looked jarring next to other sites'.
 
 ## About page
 
